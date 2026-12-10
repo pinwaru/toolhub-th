@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>วิธีคิดค่าน้ำประปา 2569 กปน. กปภ. อัตราค่าน้ำต่อหน่วย พร้อมตัวอย่างคำนวณ | ToolHub TH</title>
+
+<meta name="description" content="สรุปวิธีคิดค่าน้ำประปาบ้านอยู่อาศัยของ กปน. และ กปภ. อัตราขั้นบันไดต่อหน่วย ค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ VAT 7% พร้อมตัวอย่างบิล วิธีอ่านมิเตอร์ และเครื่องคำนวณค่าน้ำฟรี">
+
+<meta name="keywords" content="ค่าน้ำประปา, วิธีคิดค่าน้ำ, ค่าน้ำต่อหน่วย, อัตราค่าน้ำ กปน., อัตราค่าน้ำ กปภ., 1 หน่วยน้ำกี่ลิตร, อ่านมิเตอร์น้ำ, ค่าน้ำ 2569">
+<meta name="author" content="ToolHub TH">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://pinwaru.github.io/toolhub-th/blog/water-bill-calculator-guide.html">
+
+<meta property="og:title" content="วิธีคิดค่าน้ำประปา 2569 กปน. กปภ. อัตราค่าน้ำต่อหน่วย พร้อมตัวอย่างคำนวณ | ToolHub TH">
+<meta property="og:description" content="สรุปวิธีคิดค่าน้ำประปาบ้านอยู่อาศัยของ กปน. และ กปภ. อัตราขั้นบันไดต่อหน่วย ค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ VAT 7% พร้อมตัวอย่างบิล วิธีอ่านมิเตอร์ และเครื่องคำนวณค่าน้ำฟรี">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pinwaru.github.io/toolhub-th/blog/water-bill-calculator-guide.html">
+<meta property="og:image" content="https://pinwaru.github.io/toolhub-th/images/logo.png">
+
+<link rel="icon" href="../images/logo.png" type="image/png">
+<link rel="manifest" href="../manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=optional"></noscript>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V1NCHJT7HR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V1NCHJT7HR');
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">
+<a href="../index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;">
+<img src="../images/logo-nav.png" alt="ToolHub TH Logo">
+<span>ToolHub TH</span>
+</a>
+</div>
+<div class="menu">
+<a href="../index.html">หน้าแรก</a>
+<div class="dropdown">
+<button type="button" class="dropdown-toggle" aria-expanded="false">เครื่องมือ <span class="caret">▾</span></button>
+<div class="dropdown-panel mega">
+<div class="dropdown-col">
+<h4>💰 การเงิน</h4>
+<a href="../tools/tax-calculator.html">คำนวณภาษี &amp; เงินเดือนสุทธิ</a>
+<a href="../tools/overtime-calculator.html">คำนวณ OT &amp; ค่าล่วงเวลา</a>
+<a href="../tools/severance-pay-calculator.html">คำนวณค่าชดเชย &amp; อายุงาน</a>
+<a href="../tools/social-security-calculator.html">คำนวณประกันสังคม &amp; บำนาญ</a>
+<a href="../tools/transfer-fee-calculator.html">คำนวณค่าโอนที่ดิน บ้าน คอนโด</a>
+<a href="../tools/vat-calculator.html">คำนวณ VAT</a>
+<a href="../tools/discount-calculator.html">คำนวณส่วนลด</a>
+<a href="../tools/loan-calculator.html">คำนวณสินเชื่อ/ผ่อนชำระ</a>
+<a href="../tools/flat-to-effective-rate.html">แปลงดอกเบี้ย Flat → Effective</a>
+<a href="../tools/currency-converter.html">แปลงสกุลเงิน</a>
+<a href="../tools/thai-baht-text.html">แปลงเลขเป็นตัวหนังสือไทย</a>
+<a href="../tools/compound-interest-calculator.html">คำนวณดอกเบี้ยทบต้น</a>
+<a href="../tools/electricity-calculator.html">คำนวณค่าไฟ</a>
+<a href="../tools/water-bill-calculator.html">คำนวณค่าน้ำ</a>
+</div>
+<div class="dropdown-col">
+<h4>🔢 คณิตศาสตร์</h4>
+<a href="../tools/standard-calculator.html">เครื่องคิดเลขพื้นฐาน</a>
+<a href="../tools/scientific-calculator.html">เครื่องคิดเลขวิทยาศาสตร์</a>
+<a href="../tools/percentage.html">คำนวณเปอร์เซ็นต์</a>
+<a href="../tools/gpa-calculator.html">คำนวณ GPA</a>
+<a href="../tools/grade-calculator.html">คำนวณเกรด</a>
+</div>
+<div class="dropdown-col">
+<h4>❤️ สุขภาพ</h4>
+<a href="../tools/bmi-calculator.html">คำนวณ BMI</a>
+<a href="../tools/bmr-tdee-calculator.html">คำนวณ BMR &amp; TDEE</a>
+<a href="../tools/pregnancy-calculator.html">คำนวณอายุครรภ์ &amp; กำหนดคลอด</a>
+<a href="../tools/age-calculator.html">คำนวณอายุ</a>
+<a href="../tools/body-fat-calculator.html">คำนวณไขมันในร่างกาย</a>
+</div>
+<div class="dropdown-col">
+<h4>🔄 แปลงหน่วย &amp; วันที่</h4>
+<a href="../tools/unit-converter.html">แปลงหน่วย</a>
+<a href="../tools/land-area-converter.html">แปลงหน่วยที่ดิน ไร่-งาน-วา</a>
+<a href="../tools/temperature-converter.html">แปลงอุณหภูมิ</a>
+<a href="../tools/date-calculator.html">คำนวณวันที่</a>
+<a href="../tools/be-ce-year-converter.html">แปลงปี พ.ศ. ↔ ค.ศ.</a>
+</div>
+<div class="dropdown-col">
+<h4>🛠️ เครื่องมือทั่วไป</h4>
+<a href="../tools/countdown-timer.html">นาฬิกาจับเวลา &amp; นับถอยหลัง</a>
+<a href="../tools/random-picker.html">สุ่มชื่อ &amp; วงล้อสุ่ม</a>
+<a href="../tools/qr-generator.html">สร้าง QR Code</a>
+<a href="../tools/password-generator.html">สร้างรหัสผ่าน</a>
+<a href="../tools/image-compressor.html">บีบอัดรูปภาพ</a>
+<a href="../tools/pdf-converter.html">แปลงรูปเป็น PDF</a>
+<a href="../tools/text-case-converter.html">แปลงตัวพิมพ์เล็ก-ใหญ่</a>
+<a href="../tools/word-counter.html">นับคำ &amp; ตัวอักษร</a>
+</div>
+<div class="dropdown-col dropdown-col-all">
+<a class="dropdown-view-all" href="../tools.html">ดูเครื่องมือทั้งหมด →</a>
+</div>
+</div>
+</div>
+<a href="../blog.html">บทความ</a>
+<div class="dropdown">
+<button type="button" class="dropdown-toggle" aria-expanded="false">เกี่ยวกับ <span class="caret">▾</span></button>
+<div class="dropdown-panel">
+<a href="../about.html">เกี่ยวกับเรา</a>
+<a href="../contact.html">ติดต่อเรา</a>
+<a href="../donate.html">สนับสนุนเรา</a>
+<a href="../privacy.html">นโยบายความเป็นส่วนตัว</a>
+</div>
+</div>
+</div>
+</nav>
+<script src="../js/nav.js"></script>
+
+<div class="breadcrumb">
+<a href="../index.html">หน้าแรก</a>
+<span>›</span>
+<a href="../blog.html">บทความ</a>
+<span>›</span>
+<span>วิธีคิดค่าน้ำประปา</span>
+</div>
+
+<main>
+
+<div class="container">
+
+<h1>วิธีคิดค่าน้ำประปา กปน. และ กปภ. อัตราต่อหน่วย พร้อมตัวอย่างคำนวณ</h1>
+
+<p>
+บิลค่าน้ำประปาแต่ละเดือนมาจากหน่วยน้ำที่ใช้ ค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ (เฉพาะ กปน.) และภาษีมูลค่าเพิ่ม 7% โดยค่าน้ำคิดแบบ <strong>ขั้นบันได</strong> ยิ่งใช้มากยิ่งแพงขึ้นในช่วงหน่วยที่เพิ่มขึ้น บทความนี้สรุปวิธีคิดพร้อมตัวอย่าง เพื่อให้เช็กบิลของตัวเองได้ว่าถูกต้องหรือไม่
+</p>
+
+<hr>
+
+<h2>1 หน่วยน้ำประปาคือเท่าไร</h2>
+
+<p>
+<strong>1 หน่วย = 1 ลูกบาศก์เมตร (ลบ.ม.) = 1,000 ลิตร</strong> เช่น ถ้าบิลระบุว่าใช้น้ำ 20 หน่วย แปลว่าใช้ไปประมาณ 20,000 ลิตร
+</p>
+
+<hr>
+
+<h2>สูตรคิดค่าน้ำประปา</h2>
+
+<p>
+ค่าน้ำรวม = (ค่าน้ำตามขั้นบันได + ค่าน้ำดิบ + ค่าบริการรายเดือน) + VAT 7%
+</p>
+
+<ul>
+<li><strong>ค่าน้ำตามขั้นบันได:</strong> หน่วยแรก ๆ ราคาถูก หน่วยที่เกินช่วงจะคิดอัตราสูงขึ้นเฉพาะส่วนที่เกิน ไม่ได้คิดอัตราสูงทั้งบิล</li>
+<li><strong>ค่าบริการรายเดือน:</strong> เรียกเก็บตามขนาดมาตร แม้ไม่ได้ใช้น้ำ</li>
+<li><strong>ค่าน้ำดิบ:</strong> กปน. เก็บ 0.15 บาท/ลบ.ม.</li>
+<li><strong>VAT 7%:</strong> คิดจากยอดรวมข้างต้น</li>
+</ul>
+
+<hr>
+
+<h2>อัตราค่าน้ำ กปน. (กรุงเทพฯ นนทบุรี สมุทรปราการ)</h2>
+
+<table>
+<tr><th>ปริมาณน้ำ (ลบ.ม./เดือน)</th><th>อัตรา (บาท/ลบ.ม.)</th></tr>
+<tr><td>0–30</td><td>8.50</td></tr>
+<tr><td>31–40</td><td>10.03</td></tr>
+<tr><td>41–50</td><td>10.35</td></tr>
+<tr><td>51–60</td><td>10.68</td></tr>
+<tr><td>61–70</td><td>11.00</td></tr>
+<tr><td>71–80</td><td>11.33</td></tr>
+<tr><td>81–90</td><td>12.50</td></tr>
+<tr><td>91–100</td><td>12.82</td></tr>
+<tr><td>101–120</td><td>13.15</td></tr>
+<tr><td>121–160</td><td>13.47</td></tr>
+<tr><td>161–200</td><td>13.80</td></tr>
+<tr><td>201 ขึ้นไป</td><td>14.45</td></tr>
+</table>
+
+<p>กปน. มีค่าน้ำขั้นต่ำ 45 บาท/เดือน ค่าบริการรายเดือนมาตร ½ นิ้ว 25 บาท และ ¾ นิ้ว 40 บาท</p>
+
+<hr>
+
+<h2>อัตราค่าน้ำ กปภ. (ต่างจังหวัด)</h2>
+
+<table>
+<tr><th>ปริมาณน้ำ (ลบ.ม./เดือน)</th><th>อัตรา (บาท/ลบ.ม.)</th></tr>
+<tr><td>0–10</td><td>10.20</td></tr>
+<tr><td>11–20</td><td>16.00</td></tr>
+<tr><td>21–30</td><td>19.00</td></tr>
+<tr><td>31–50</td><td>21.20</td></tr>
+</table>
+
+<p>
+กปภ. ไม่มีค่าน้ำขั้นต่ำสำหรับบ้านอยู่อาศัย ค่าบริการมาตร ½ นิ้ว 30 บาท และ ¾ นิ้ว 50 บาท ถ้าเดือนไหนใช้เกิน 50 ลบ.ม. ส่วนที่เกินจะคิดตามอัตราประเภท 2 ของพื้นที่นั้น ซึ่งแต่ละพื้นที่ไม่เท่ากัน
+</p>
+
+<hr>
+
+<h2>ตัวอย่างที่ 1: บ้านในเขต กปน. ใช้น้ำ 20 หน่วย (มาตร ½ นิ้ว)</h2>
+
+<ul>
+<li>ค่าน้ำ: 20 × 8.50 = <strong>170.00</strong> บาท</li>
+<li>ค่าน้ำดิบ: 20 × 0.15 = <strong>3.00</strong> บาท</li>
+<li>ค่าบริการมาตร ½ นิ้ว: <strong>25.00</strong> บาท</li>
+<li>รวมก่อน VAT: <strong>198.00</strong> บาท</li>
+<li>VAT 7%: <strong>13.86</strong> บาท</li>
+<li>รวมทั้งสิ้น: <strong>211.86</strong> บาท</li>
+</ul>
+
+<h2>ตัวอย่างที่ 2: บ้านในเขต กปน. ใช้น้ำ 35 หน่วย</h2>
+
+<p>
+30 หน่วยแรกคิด 8.50 บาท = 255.00 บาท และอีก 5 หน่วยที่เกินคิด 10.03 บาท = 50.15 บาท รวมค่าน้ำ <strong>305.15</strong> บาท บวกค่าน้ำดิบ 5.25 บาท และค่าบริการ 25 บาท เป็น 335.40 บาท เมื่อรวม VAT แล้วเป็น <strong>358.88</strong> บาท
+</p>
+
+<h2>ตัวอย่างที่ 3: บ้านในเขต กปภ. ใช้น้ำ 20 หน่วย (มาตร ½ นิ้ว)</h2>
+
+<ul>
+<li>10 หน่วยแรก: 10 × 10.20 = 102.00 บาท</li>
+<li>หน่วยที่ 11-20: 10 × 16.00 = 160.00 บาท</li>
+<li>ค่าน้ำ: <strong>262.00</strong> บาท</li>
+<li>ค่าบริการมาตร ½ นิ้ว: 30.00 บาท</li>
+<li>รวมก่อน VAT: 292.00 บาท และ VAT 7%: 20.44 บาท</li>
+<li>รวมทั้งสิ้น: <strong>312.44</strong> บาท</li>
+</ul>
+
+<hr>
+
+<h2>วิธีอ่านมิเตอร์น้ำและหาจำนวนหน่วยที่ใช้</h2>
+
+<p>
+มาตรวัดน้ำมักมีตัวเลขหลักสีดำซึ่งแสดงลูกบาศก์เมตร (หน่วย) และเข็มหรือหลักสีแดงซึ่งแสดงเศษของหน่วย ให้ใช้ตัวเลขสีดำจดเลขมาตรทุกเดือน แล้วนำ <strong>เลขมาตรครั้งนี้ − เลขมาตรครั้งก่อน</strong> จะได้จำนวนหน่วยที่ใช้ในเดือนนั้น ในเครื่องคำนวณมีช่องกรอกเลขมาตรให้แล้ว
+</p>
+
+<hr>
+
+<h2>มาตรการช่วยค่าน้ำสำหรับผู้ถือบัตรสวัสดิการแห่งรัฐ</h2>
+
+<p>
+ตามข่าวที่เผยแพร่เมื่อกรกฎาคม 2569 ผู้ถือบัตรสวัสดิการแห่งรัฐที่ลงทะเบียนไว้ได้รับการช่วยเหลือค่าน้ำสูงสุด 100 บาทต่อครัวเรือนต่อเดือน โดยบิลไม่เกิน 100 บาทรัฐช่วยทั้งหมด บิล 100-315 บาทรัฐช่วย 100 บาท และบิลเกิน 315 บาทไม่ได้รับสิทธิ์ในเดือนนั้น เงื่อนไขและช่วงลงทะเบียนอาจเปลี่ยนแปลง ควรตรวจสอบกับ กปน. หรือ กปภ. อีกครั้ง
+(<a href="https://www.thansettakij.com/general-news/664388" target="_blank" rel="noopener">อ้างอิงข่าวฐานเศรษฐกิจ</a>)
+</p>
+
+<hr>
+
+<h2>เคล็ดลับลดค่าน้ำ</h2>
+
+<ul>
+<li>ตรวจก๊อกและชักโครกรั่ว วิธีเช็กคือปิดน้ำทุกจุดในบ้านแล้วดูว่าเข็มมาตรยังหมุนอยู่หรือไม่</li>
+<li>ใช้ภาชนะรองน้ำล้างผักหรือล้างจานแทนการเปิดน้ำทิ้ง</li>
+<li>ติดอุปกรณ์ประหยัดน้ำ เช่น ฝักบัวแรงดันดีที่ใช้น้ำน้อย</li>
+<li>รดน้ำต้นไม้ช่วงเช้าหรือเย็น และใช้น้ำที่ผ่านการใช้แล้วในงานที่ไม่ต้องสะอาดมาก</li>
+<li>จดเลขมาตรทุกเดือนเพื่อดูว่าใช้น้ำผิดปกติหรือไม่</li>
+</ul>
+
+<hr>
+
+<h2>ใช้เครื่องคำนวณค่าน้ำออนไลน์ฟรี</h2>
+
+<p>
+เลือกผู้ให้บริการและขนาดมาตร กรอกหน่วยที่ใช้หรือเลขมาตร ระบบจะแจกแจงค่าน้ำตามขั้นบันได ค่าบริการ ค่าน้ำดิบ และ VAT ให้ครบ รวมถึงคำนวณย้อนกลับจากยอดบิลได้
+</p>
+
+<p style="text-align:center;">
+<a class="back" href="../tools/water-bill-calculator.html">
+💧 เปิดเครื่องคำนวณค่าน้ำประปาฟรี
+</a>
+</p>
+
+<h2>บทความที่เกี่ยวข้อง</h2>
+
+<ul>
+<li><a href="electricity-calculator-guide.html">วิธีคิดค่าไฟ อัตราค่าไฟบ้านอยู่อาศัย ค่า Ft</a></li>
+<li><a href="unit-converter-guide.html">วิธีแปลงหน่วยความยาว น้ำหนัก ปริมาตร</a></li>
+<li><a href="vat-guide.html">วิธีคำนวณ VAT 7%</a></li>
+</ul>
+
+<h2>คำถามที่พบบ่อย (FAQ)</h2>
+
+<h3>ค่าน้ำประปาคิดหน่วยละกี่บาท?</h3>
+<p>
+ขึ้นกับผู้ให้บริการและปริมาณที่ใช้ บ้านอยู่อาศัยในเขต กปน. คิด 8.50 บาท/ลบ.ม. สำหรับ 30 หน่วยแรก แล้วเพิ่มเป็นขั้นบันไดจนถึง 14.45 บาท/ลบ.ม. เมื่อใช้เกิน 200 หน่วย ส่วน กปภ. คิด 10.20 บาท/ลบ.ม. สำหรับ 10 หน่วยแรก 16.00 บาทสำหรับหน่วยที่ 11-20 19.00 บาทสำหรับหน่วยที่ 21-30 และ 21.20 บาทสำหรับหน่วยที่ 31-50 (ยังไม่รวมค่าบริการรายเดือนและ VAT)
+</p>
+
+<h3>1 หน่วยน้ำประปาเท่ากับกี่ลิตร?</h3>
+<p>
+1 หน่วยน้ำประปาเท่ากับ 1 ลูกบาศก์เมตร (ลบ.ม.) หรือ 1,000 ลิตร
+</p>
+
+<h3>ใช้น้ำ 20 หน่วย ค่าน้ำเท่าไร?</h3>
+<p>
+ถ้าใช้มาตร ½ นิ้ว รวม VAT 7% กปน. ประมาณ 211.86 บาท (ค่าน้ำ 170 + ค่าน้ำดิบ 3 + ค่าบริการ 25 บาท แล้วบวก VAT) ส่วน กปภ. พื้นที่ทั่วไปประมาณ 312.44 บาท (ค่าน้ำ 262 + ค่าบริการ 30 บาท แล้วบวก VAT)
+</p>
+
+<h3>ค่าบริการรายเดือนของมาตรน้ำคิดอย่างไร?</h3>
+<p>
+เรียกเก็บทุกเดือนตามขนาดมาตรวัดน้ำ แม้ไม่ได้ใช้น้ำ บ้านทั่วไปใช้มาตร ½ นิ้ว ซึ่ง กปน. 25 บาท/เดือน และ กปภ. 30 บาท/เดือน (ยังไม่รวม VAT)
+</p>
+
+<h3>ถ้ารู้ยอดบิลแล้ว จะรู้ได้อย่างไรว่าใช้น้ำกี่หน่วย?</h3>
+<p>
+ใช้ช่องคำนวณย้อนกลับในหน้านี้ กรอกยอดรวมในบิล ระบบจะค้นหาจำนวนหน่วยที่ให้ยอดใกล้เคียงที่สุดตามการตั้งค่าผู้ให้บริการและขนาดมาตร
+</p>
+
+<hr>
+
+<p style="text-align:center;">
+<a class="back" href="../blog.html">
+← กลับหน้าบทความ
+</a>
+</p>
+
+<p><small>แหล่งข้อมูลอัตรา: <a href="https://www.mwa.co.th/en/services/users-should-know/users-service-rate/" target="_blank" rel="noopener">กปน. อัตราค่าน้ำ</a>, <a href="https://www.mwa.co.th/services/users-should-know/water-and-service-rates/monthly-service-fee/" target="_blank" rel="noopener">กปน. ค่าบริการรายเดือน</a>, <a href="https://www.pwa.co.th/contents/service/table-price" target="_blank" rel="noopener">กปภ. อัตราค่าน้ำ</a>, <a href="https://www.pwa.co.th/contents/service/customer-guide" target="_blank" rel="noopener">กปภ. คู่มือการใช้บริการ</a> (ตรวจสอบเมื่อ ธันวาคม 2569)</small></p>
+
+</div>
+
+</main>
+
+<footer>
+
+<h3>ToolHub TH</h3>
+
+<p>
+
+รวมเครื่องมือออนไลน์ฟรี สำหรับนักเรียน นักศึกษา และทุกคน
+
+</p>
+
+<p>
+
+
+<a href="../blog.html">บทความ</a> |
+
+<a href="../about.html">เกี่ยวกับ</a> |
+
+<a href="../contact.html">ติดต่อ</a> |
+
+<a href="../privacy.html">นโยบายความเป็นส่วนตัว</a>
+
+</p>
+
+<p>
+
+© 2026 ToolHub TH. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!-- Article Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "วิธีคิดค่าน้ำประปา กปน. และ กปภ. อัตราต่อหน่วย พร้อมตัวอย่างคำนวณ",
+  "description": "สรุปวิธีคิดค่าน้ำประปาบ้านอยู่อาศัยของ กปน. และ กปภ. อัตราขั้นบันไดต่อหน่วย ค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ VAT 7% พร้อมตัวอย่างบิล วิธีอ่านมิเตอร์ และเครื่องคำนวณค่าน้ำฟรี",
+  "author": {
+    "@type": "Organization",
+    "name": "ToolHub TH"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolHub TH",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pinwaru.github.io/toolhub-th/images/logo.png"
+    }
+  },
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "mainEntityOfPage": "https://pinwaru.github.io/toolhub-th/blog/water-bill-calculator-guide.html"
+}
+</script>
+<!-- FAQ Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ค่าน้ำประปาคิดหน่วยละกี่บาท?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ขึ้นกับผู้ให้บริการและปริมาณที่ใช้ บ้านอยู่อาศัยในเขต กปน. คิด 8.50 บาท/ลบ.ม. สำหรับ 30 หน่วยแรก แล้วเพิ่มเป็นขั้นบันไดจนถึง 14.45 บาท/ลบ.ม. เมื่อใช้เกิน 200 หน่วย ส่วน กปภ. คิด 10.20 บาท/ลบ.ม. สำหรับ 10 หน่วยแรก 16.00 บาทสำหรับหน่วยที่ 11-20 19.00 บาทสำหรับหน่วยที่ 21-30 และ 21.20 บาทสำหรับหน่วยที่ 31-50 (ยังไม่รวมค่าบริการรายเดือนและ VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1 หน่วยน้ำประปาเท่ากับกี่ลิตร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 หน่วยน้ำประปาเท่ากับ 1 ลูกบาศก์เมตร (ลบ.ม.) หรือ 1,000 ลิตร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ใช้น้ำ 20 หน่วย ค่าน้ำเท่าไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าใช้มาตร ½ นิ้ว รวม VAT 7% กปน. ประมาณ 211.86 บาท (ค่าน้ำ 170 + ค่าน้ำดิบ 3 + ค่าบริการ 25 บาท แล้วบวก VAT) ส่วน กปภ. พื้นที่ทั่วไปประมาณ 312.44 บาท (ค่าน้ำ 262 + ค่าบริการ 30 บาท แล้วบวก VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ค่าบริการรายเดือนของมาตรน้ำคิดอย่างไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "เรียกเก็บทุกเดือนตามขนาดมาตรวัดน้ำ แม้ไม่ได้ใช้น้ำ บ้านทั่วไปใช้มาตร ½ นิ้ว ซึ่ง กปน. 25 บาท/เดือน และ กปภ. 30 บาท/เดือน (ยังไม่รวม VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ถ้ารู้ยอดบิลแล้ว จะรู้ได้อย่างไรว่าใช้น้ำกี่หน่วย?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ใช้ช่องคำนวณย้อนกลับในหน้านี้ กรอกยอดรวมในบิล ระบบจะค้นหาจำนวนหน่วยที่ให้ยอดใกล้เคียงที่สุดตามการตั้งค่าผู้ให้บริการและขนาดมาตร"
+      }
+    }
+  ]
+}
+</script>
+<!-- Breadcrumb Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://pinwaru.github.io/toolhub-th/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "บทความ",
+      "item": "https://pinwaru.github.io/toolhub-th/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "วิธีคิดค่าน้ำประปา",
+      "item": "https://pinwaru.github.io/toolhub-th/blog/water-bill-calculator-guide.html"
+    }
+  ]
+}
+</script>
+<!-- WebSite Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://pinwaru.github.io/toolhub-th/",
+  "name": "ToolHub TH",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolHub TH"
+  }
+}
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>คำนวณค่าน้ำประปา กปน. กปภ. 2569 ออนไลน์ฟรี | ToolHub TH</title>
+
+<meta name="description" content="เครื่องคำนวณค่าน้ำประปาออนไลน์ฟรี ทั้งการประปานครหลวง (กปน.) และการประปาส่วนภูมิภาค (กปภ.) คิดแบบขั้นบันไดตามอัตราบ้านอยู่อาศัย รวมค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ และ VAT 7% คำนวณจากเลขมาตรหรือย้อนกลับจากยอดบิลว่าใช้น้ำกี่หน่วย">
+
+<meta name="keywords" content="คำนวณค่าน้ำ, ค่าน้ำประปา, ค่าน้ำประปา 2569, ค่าน้ำต่อหน่วย, ค่าน้ำ กปน., ค่าน้ำ กปภ., คิดค่าน้ำ, อัตราค่าน้ำประปา, ค่าน้ำ 1 หน่วย กี่บาท, Water Bill Calculator">
+
+<meta name="author" content="ToolHub TH">
+
+<meta name="robots" content="index,follow">
+
+<meta name="theme-color" content="#2563eb">
+
+<link rel="canonical" href="https://pinwaru.github.io/toolhub-th/tools/water-bill-calculator.html">
+
+<meta property="og:title" content="คำนวณค่าน้ำประปา กปน. กปภ. 2569 ออนไลน์ฟรี | ToolHub TH">
+
+<meta property="og:description" content="คำนวณค่าน้ำประปา กปน. และ กปภ. แบบขั้นบันได รวมค่าบริการ ค่าน้ำดิบ และ VAT คำนวณย้อนกลับจากยอดบิลได้">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://pinwaru.github.io/toolhub-th/tools/water-bill-calculator.html">
+
+<meta property="og:image" content="https://pinwaru.github.io/toolhub-th/images/logo.png">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="คำนวณค่าน้ำประปา กปน. กปภ. 2569 ออนไลน์ฟรี | ToolHub TH">
+
+<meta name="twitter:description" content="คำนวณค่าน้ำประปา กปน. และ กปภ. แบบขั้นบันได รวมค่าบริการ ค่าน้ำดิบ และ VAT คำนวณย้อนกลับจากยอดบิลได้">
+
+<link rel="icon" href="../images/logo.png" type="image/png">
+
+<link rel="manifest" href="../manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=optional"></noscript>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V1NCHJT7HR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-V1NCHJT7HR');
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">
+<a href="../index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;">
+<img src="../images/logo-nav.png" alt="ToolHub TH Logo">
+<span>ToolHub TH</span>
+</a>
+</div>
+<div class="menu">
+<a href="../index.html">หน้าแรก</a>
+<div class="dropdown">
+<button type="button" class="dropdown-toggle" aria-expanded="false">เครื่องมือ <span class="caret">▾</span></button>
+<div class="dropdown-panel mega">
+<div class="dropdown-col">
+<h4>💰 การเงิน</h4>
+<a href="../tools/tax-calculator.html">คำนวณภาษี &amp; เงินเดือนสุทธิ</a>
+<a href="../tools/overtime-calculator.html">คำนวณ OT &amp; ค่าล่วงเวลา</a>
+<a href="../tools/severance-pay-calculator.html">คำนวณค่าชดเชย &amp; อายุงาน</a>
+<a href="../tools/social-security-calculator.html">คำนวณประกันสังคม &amp; บำนาญ</a>
+<a href="../tools/transfer-fee-calculator.html">คำนวณค่าโอนที่ดิน บ้าน คอนโด</a>
+<a href="../tools/vat-calculator.html">คำนวณ VAT</a>
+<a href="../tools/discount-calculator.html">คำนวณส่วนลด</a>
+<a href="../tools/loan-calculator.html">คำนวณสินเชื่อ/ผ่อนชำระ</a>
+<a href="../tools/flat-to-effective-rate.html">แปลงดอกเบี้ย Flat → Effective</a>
+<a href="../tools/currency-converter.html">แปลงสกุลเงิน</a>
+<a href="../tools/thai-baht-text.html">แปลงเลขเป็นตัวหนังสือไทย</a>
+<a href="../tools/compound-interest-calculator.html">คำนวณดอกเบี้ยทบต้น</a>
+<a href="../tools/electricity-calculator.html">คำนวณค่าไฟ</a>
+<a href="../tools/water-bill-calculator.html">คำนวณค่าน้ำ</a>
+</div>
+<div class="dropdown-col">
+<h4>🔢 คณิตศาสตร์</h4>
+<a href="../tools/standard-calculator.html">เครื่องคิดเลขพื้นฐาน</a>
+<a href="../tools/scientific-calculator.html">เครื่องคิดเลขวิทยาศาสตร์</a>
+<a href="../tools/percentage.html">คำนวณเปอร์เซ็นต์</a>
+<a href="../tools/gpa-calculator.html">คำนวณ GPA</a>
+<a href="../tools/grade-calculator.html">คำนวณเกรด</a>
+</div>
+<div class="dropdown-col">
+<h4>❤️ สุขภาพ</h4>
+<a href="../tools/bmi-calculator.html">คำนวณ BMI</a>
+<a href="../tools/bmr-tdee-calculator.html">คำนวณ BMR &amp; TDEE</a>
+<a href="../tools/pregnancy-calculator.html">คำนวณอายุครรภ์ &amp; กำหนดคลอด</a>
+<a href="../tools/age-calculator.html">คำนวณอายุ</a>
+<a href="../tools/body-fat-calculator.html">คำนวณไขมันในร่างกาย</a>
+</div>
+<div class="dropdown-col">
+<h4>🔄 แปลงหน่วย &amp; วันที่</h4>
+<a href="../tools/unit-converter.html">แปลงหน่วย</a>
+<a href="../tools/land-area-converter.html">แปลงหน่วยที่ดิน ไร่-งาน-วา</a>
+<a href="../tools/temperature-converter.html">แปลงอุณหภูมิ</a>
+<a href="../tools/date-calculator.html">คำนวณวันที่</a>
+<a href="../tools/be-ce-year-converter.html">แปลงปี พ.ศ. ↔ ค.ศ.</a>
+</div>
+<div class="dropdown-col">
+<h4>🛠️ เครื่องมือทั่วไป</h4>
+<a href="../tools/countdown-timer.html">นาฬิกาจับเวลา &amp; นับถอยหลัง</a>
+<a href="../tools/random-picker.html">สุ่มชื่อ &amp; วงล้อสุ่ม</a>
+<a href="../tools/qr-generator.html">สร้าง QR Code</a>
+<a href="../tools/password-generator.html">สร้างรหัสผ่าน</a>
+<a href="../tools/image-compressor.html">บีบอัดรูปภาพ</a>
+<a href="../tools/pdf-converter.html">แปลงรูปเป็น PDF</a>
+<a href="../tools/text-case-converter.html">แปลงตัวพิมพ์เล็ก-ใหญ่</a>
+<a href="../tools/word-counter.html">นับคำ &amp; ตัวอักษร</a>
+</div>
+<div class="dropdown-col dropdown-col-all">
+<a class="dropdown-view-all" href="../tools.html">ดูเครื่องมือทั้งหมด →</a>
+</div>
+</div>
+</div>
+<a href="../blog.html">บทความ</a>
+<div class="dropdown">
+<button type="button" class="dropdown-toggle" aria-expanded="false">เกี่ยวกับ <span class="caret">▾</span></button>
+<div class="dropdown-panel">
+<a href="../about.html">เกี่ยวกับเรา</a>
+<a href="../contact.html">ติดต่อเรา</a>
+<a href="../donate.html">สนับสนุนเรา</a>
+<a href="../privacy.html">นโยบายความเป็นส่วนตัว</a>
+</div>
+</div>
+</div>
+</nav>
+<script src="../js/nav.js"></script>
+<script src="../js/copy-result.js"></script>
+<script src="../js/result-focus.js"></script>
+
+<div class="breadcrumb">
+
+<a href="../index.html">หน้าแรก</a>
+
+<span>›</span>
+
+<a href="../tools.html">เครื่องมือ</a>
+
+<span>›</span>
+
+<span>คำนวณค่าน้ำ</span>
+
+</div>
+
+<main>
+
+<div class="container">
+
+<h1>💧 คำนวณค่าน้ำประปา (กปน. / กปภ.)</h1>
+
+<p>
+คำนวณค่าน้ำประปาบ้านอยู่อาศัยตามอัตราของ
+<strong>การประปานครหลวง (กปน.)</strong> และ
+<strong>การประปาส่วนภูมิภาค (กปภ.)</strong>
+คิดแบบขั้นบันได รวมค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ และ VAT 7%
+กรอกหน่วยที่ใช้ หรือกรอกเลขมาตรครั้งก่อน-ครั้งนี้ก็ได้ และคำนวณย้อนกลับจากยอดบิลได้ว่าใช้น้ำกี่หน่วย
+</p>
+
+<div class="tool">
+
+<h2>ตั้งค่าการคำนวณ</h2>
+
+<label for="provider">ผู้ให้บริการน้ำประปา</label>
+
+<select id="provider" onchange="onProviderChange()">
+<option value="mwa">กปน. (กรุงเทพฯ นนทบุรี สมุทรปราการ)</option>
+<option value="pwa">กปภ. (ต่างจังหวัด)</option>
+</select>
+
+<br><br>
+
+<label for="meter">ขนาดมาตรวัดน้ำ <small>(บ้านทั่วไปมักใช้ ½ หรือ ¾ นิ้ว ดูได้จากใบแจ้งหนี้)</small></label>
+
+<select id="meter">
+<option value="0.5">½ นิ้ว (บ้านทั่วไป)</option>
+<option value="0.75">¾ นิ้ว</option>
+<option value="1">1 นิ้ว</option>
+<option value="1.5">1½ นิ้ว</option>
+<option value="2">2 นิ้ว</option>
+<option value="3">3 นิ้ว</option>
+<option value="4">4 นิ้ว</option>
+<option value="6">6 นิ้ว</option>
+<option value="8">8 นิ้ว</option>
+</select>
+
+<div id="areaRow" style="display:none;">
+
+<br>
+
+<label for="area">พื้นที่ กปภ. <small>(มีผลเฉพาะน้ำส่วนที่เกิน 50 ลบ.ม./เดือน)</small></label>
+
+<select id="area">
+<option value="general">สาขาทั่วประเทศ (ตารางที่ 3)</option>
+<option value="phuket">ภูเก็ต เกาะสมุย เกาะพะงัน (ตารางที่ 2)</option>
+<option value="private">พื้นที่เอกชนร่วมลงทุน (ตารางที่ 1)</option>
+</select>
+
+</div>
+
+<br><br>
+
+<label>
+<input type="checkbox" id="vat" checked>
+รวมภาษีมูลค่าเพิ่ม (VAT) 7%
+</label>
+
+<div id="rawRow">
+
+<br>
+
+<label>
+<input type="checkbox" id="raw" checked>
+รวมค่าน้ำดิบ 0.15 บาท/ลบ.ม. (เฉพาะ กปน.)
+</label>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="tool">
+
+<h2>คำนวณค่าน้ำจากหน่วยที่ใช้</h2>
+
+<label for="units">หน่วยน้ำที่ใช้ในเดือนนี้ (ลบ.ม. หรือ "หน่วย")</label>
+
+<input
+type="number"
+inputmode="decimal"
+id="units"
+placeholder="เช่น 20"
+min="0"
+step="any">
+
+<p style="margin:14px 0 6px;"><small>หรือกรอกเลขมาตร (ถ้ากรอกครบทั้งสองช่อง ระบบจะใช้ค่านี้แทนช่องด้านบน)</small></p>
+
+<label for="prevRead">เลขมาตรครั้งก่อน</label>
+
+<input
+type="number"
+inputmode="decimal"
+id="prevRead"
+placeholder="เช่น 1250"
+min="0"
+step="any">
+
+<br><br>
+
+<label for="currRead">เลขมาตรครั้งนี้</label>
+
+<input
+type="number"
+inputmode="decimal"
+id="currRead"
+placeholder="เช่น 1270"
+min="0"
+step="any">
+
+<br><br>
+
+<button onclick="calculateWater()">
+
+คำนวณค่าน้ำ
+
+</button>
+
+<button type="button" onclick="resetWater()">
+
+ล้างข้อมูล
+
+</button>
+
+</div>
+
+<br>
+
+<div class="result" id="result">
+
+<p>
+
+ผลลัพธ์จะแสดงที่นี่
+
+</p>
+
+</div>
+
+<hr>
+
+<div class="tool">
+
+<h2>🔄 คำนวณย้อนกลับ: จากยอดบิลเป็นกี่หน่วย</h2>
+
+<p><small>ใช้การตั้งค่าด้านบน (ผู้ให้บริการ ขนาดมาตร VAT) กรอกยอดรวมในใบแจ้งหนี้ ระบบจะประมาณว่าใช้น้ำไปกี่หน่วย</small></p>
+
+<label for="billAmount">ยอดค่าน้ำรวมในบิล (บาท)</label>
+
+<input
+type="number"
+inputmode="decimal"
+id="billAmount"
+placeholder="เช่น 211.86"
+min="0"
+step="any">
+
+<br><br>
+
+<button onclick="reverseWater()">
+
+หาจำนวนหน่วยที่ใช้
+
+</button>
+
+</div>
+
+<br>
+
+<div class="result" id="result2">
+
+<p>
+
+ผลลัพธ์จะแสดงที่นี่
+
+</p>
+
+</div>
+
+<hr>
+
+<h2>📖 วิธีใช้งาน</h2>
+
+<ol>
+
+<li>เลือก <strong>ผู้ให้บริการ</strong> ว่าบ้านอยู่ในเขต กปน. (กรุงเทพฯ นนทบุรี สมุทรปราการ) หรือ กปภ. (จังหวัดอื่น)</li>
+
+<li>เลือก <strong>ขนาดมาตรวัดน้ำ</strong> ซึ่งกำหนดค่าบริการรายเดือน (บ้านส่วนใหญ่ใช้ ½ หรือ ¾ นิ้ว)</li>
+
+<li>กรอก <strong>หน่วยที่ใช้</strong> หรือกรอกเลขมาตรครั้งก่อนและครั้งนี้ แล้วกดคำนวณ</li>
+
+<li>กด <strong>คัดลอกผลลัพธ์</strong> เพื่อส่งต่อในแชต หรือใช้ช่องย้อนกลับเพื่อเช็กว่ายอดบิลสมเหตุสมผลกับหน่วยที่ใช้หรือไม่</li>
+
+</ol>
+
+<hr>
+
+<h2 id="mwa-rate">📏 อัตราค่าน้ำ กปน. บ้านอยู่อาศัย (ประเภท 1)</h2>
+
+<p>กปน. คิดค่าน้ำแบบขั้นบันได ยิ่งใช้มากยิ่งแพงขึ้นเฉพาะหน่วยในช่วงนั้น ๆ (ยังไม่รวม VAT)</p>
+
+<table>
+
+<tr>
+<th>ปริมาณน้ำที่ใช้ (ลบ.ม./เดือน)</th>
+<th>อัตรา (บาท/ลบ.ม.)</th>
+</tr>
+
+<tr><td>0–30</td><td>8.50</td></tr>
+<tr><td>31–40</td><td>10.03</td></tr>
+<tr><td>41–50</td><td>10.35</td></tr>
+<tr><td>51–60</td><td>10.68</td></tr>
+<tr><td>61–70</td><td>11.00</td></tr>
+<tr><td>71–80</td><td>11.33</td></tr>
+<tr><td>81–90</td><td>12.50</td></tr>
+<tr><td>91–100</td><td>12.82</td></tr>
+<tr><td>101–120</td><td>13.15</td></tr>
+<tr><td>121–160</td><td>13.47</td></tr>
+<tr><td>161–200</td><td>13.80</td></tr>
+<tr><td>201 ขึ้นไป</td><td>14.45</td></tr>
+
+</table>
+
+<p>ค่าน้ำขั้นต่ำของ กปน. คือ 45 บาท/เดือน และมีค่าน้ำดิบ 0.15 บาท/ลบ.ม. เก็บเพิ่มจากผู้ใช้น้ำ</p>
+
+<hr>
+
+<h2 id="pwa-rate">📏 อัตราค่าน้ำ กปภ. บ้านอยู่อาศัย (ประเภท 1)</h2>
+
+<table>
+
+<tr>
+<th>ปริมาณน้ำที่ใช้ (ลบ.ม./เดือน)</th>
+<th>อัตรา (บาท/ลบ.ม.)</th>
+</tr>
+
+<tr><td>0–10</td><td>10.20</td></tr>
+<tr><td>11–20</td><td>16.00</td></tr>
+<tr><td>21–30</td><td>19.00</td></tr>
+<tr><td>31–50</td><td>21.20</td></tr>
+
+</table>
+
+<p>อัตราช่วง 0–50 ลบ.ม. เหมือนกันทุกพื้นที่ ผู้ใช้ที่อยู่อาศัยที่ใช้เกิน 50 ลบ.ม. ในเดือนใด จะถูกคิดส่วนที่เกินตั้งแต่หน่วยที่ 51 ตามอัตราประเภท 2 (ราชการและธุรกิจขนาดเล็ก) ของพื้นที่นั้น ซึ่งแต่ละพื้นที่ไม่เท่ากัน ผู้ใช้ที่อยู่อาศัยไม่มีค่าน้ำขั้นต่ำ</p>
+
+<hr>
+
+<h2 id="service-fee">🔧 ค่าบริการรายเดือนตามขนาดมาตร</h2>
+
+<table>
+
+<tr>
+<th>ขนาดมาตร</th>
+<th>กปน. (บาท/เดือน)</th>
+<th>กปภ. (บาท/เดือน)</th>
+</tr>
+
+<tr><td>½ นิ้ว</td><td>25</td><td>30</td></tr>
+<tr><td>¾ นิ้ว</td><td>40</td><td>50</td></tr>
+<tr><td>1 นิ้ว</td><td>50</td><td>60</td></tr>
+<tr><td>1½ นิ้ว</td><td>80</td><td>90</td></tr>
+<tr><td>2 นิ้ว</td><td>300</td><td>350</td></tr>
+<tr><td>3 นิ้ว</td><td>400</td><td>450</td></tr>
+<tr><td>4 นิ้ว</td><td>500</td><td>550</td></tr>
+<tr><td>6 นิ้ว</td><td>900</td><td>950</td></tr>
+<tr><td>8 นิ้ว</td><td>1100</td><td>1200</td></tr>
+
+</table>
+
+<p>ค่าบริการเรียกเก็บทุกเดือนแม้ไม่ได้ใช้น้ำ (ยังไม่รวม VAT)</p>
+
+<hr>
+
+<h2 id="example">🧮 ตัวอย่างค่าน้ำตามหน่วยที่ใช้ (มาตร ½ นิ้ว รวม VAT 7%)</h2>
+
+<h3>กปน.</h3>
+
+<table>
+
+<tr>
+<th>ใช้น้ำ (หน่วย)</th>
+<th>ค่าน้ำ (บาท)</th>
+<th>ค่าน้ำดิบ (บาท)</th>
+<th>ค่าบริการ (บาท)</th>
+<th>รวมทั้งสิ้น (บาท)</th>
+</tr>
+
+<tr><td>5</td><td>45.00</td><td>0.75</td><td>25.00</td><td><strong>75.70</strong></td></tr>
+<tr><td>10</td><td>85.00</td><td>1.50</td><td>25.00</td><td><strong>119.31</strong></td></tr>
+<tr><td>15</td><td>127.50</td><td>2.25</td><td>25.00</td><td><strong>165.58</strong></td></tr>
+<tr><td>20</td><td>170.00</td><td>3.00</td><td>25.00</td><td><strong>211.86</strong></td></tr>
+<tr><td>25</td><td>212.50</td><td>3.75</td><td>25.00</td><td><strong>258.14</strong></td></tr>
+<tr><td>30</td><td>255.00</td><td>4.50</td><td>25.00</td><td><strong>304.42</strong></td></tr>
+<tr><td>40</td><td>355.30</td><td>6.00</td><td>25.00</td><td><strong>413.34</strong></td></tr>
+<tr><td>50</td><td>458.80</td><td>7.50</td><td>25.00</td><td><strong>525.69</strong></td></tr>
+
+</table>
+
+<h3>กปภ. (พื้นที่ทั่วไป)</h3>
+
+<table>
+
+<tr>
+<th>ใช้น้ำ (หน่วย)</th>
+<th>ค่าน้ำ (บาท)</th>
+<th>ค่าบริการ (บาท)</th>
+<th>รวมทั้งสิ้น (บาท)</th>
+</tr>
+
+<tr><td>5</td><td>51.00</td><td>30.00</td><td><strong>86.67</strong></td></tr>
+<tr><td>10</td><td>102.00</td><td>30.00</td><td><strong>141.24</strong></td></tr>
+<tr><td>15</td><td>182.00</td><td>30.00</td><td><strong>226.84</strong></td></tr>
+<tr><td>20</td><td>262.00</td><td>30.00</td><td><strong>312.44</strong></td></tr>
+<tr><td>25</td><td>357.00</td><td>30.00</td><td><strong>414.09</strong></td></tr>
+<tr><td>30</td><td>452.00</td><td>30.00</td><td><strong>515.74</strong></td></tr>
+<tr><td>40</td><td>664.00</td><td>30.00</td><td><strong>742.58</strong></td></tr>
+<tr><td>50</td><td>876.00</td><td>30.00</td><td><strong>969.42</strong></td></tr>
+
+</table>
+
+<hr>
+
+<section class="section">
+
+<h2>⚠️ ข้อควรทราบ</h2>
+
+<ul>
+
+<li>ผลลัพธ์เป็น <strong>ค่าประมาณ</strong> ตัวเลขจริงขึ้นกับใบแจ้งหนี้ของ กปน. หรือ กปภ. ในรอบนั้น</li>
+
+<li>อัตราที่ใช้ตรวจสอบจากหน้าอัตราค่าน้ำของ <a href="https://www.mwa.co.th/en/services/users-should-know/users-service-rate/" target="_blank" rel="noopener">กปน.</a> และ <a href="https://www.pwa.co.th/contents/service/table-price" target="_blank" rel="noopener">กปภ.</a> เมื่อเดือนธันวาคม 2569 หากมีประกาศปรับอัตราใหม่ ควรยึดตามประกาศของหน่วยงาน</li>
+
+<li>เครื่องมือนี้คำนวณเฉพาะ <strong>ผู้ใช้น้ำประเภทบ้านอยู่อาศัย</strong> ไม่รวมค่าบำบัดน้ำเสียหรือค่าใช้จ่ายอื่นที่ท้องถิ่นอาจเรียกเก็บ</li>
+
+<li>กปภ. บางพื้นที่ (ภูเก็ต เกาะสมุย เกาะพะงัน และพื้นที่เอกชนร่วมลงทุน) ใช้ตารางอัตราของตนเอง เครื่องมือนี้รองรับเฉพาะส่วนที่เกิน 50 ลบ.ม.</li>
+
+<li>ค่าน้ำดิบ 0.15 บาท/ลบ.ม. ของ กปน. อ้างอิงข้อมูลที่หน่วยงานเปิดเผย หากบิลของคุณไม่มีรายการนี้ ให้เอาเครื่องหมายถูกออก</li>
+
+</ul>
+
+</section>
+
+<hr>
+
+<section class="section">
+
+<h2>🔗 เครื่องมือที่เกี่ยวข้อง</h2>
+
+<ul>
+
+<li><a href="electricity-calculator.html">⚡ คำนวณค่าไฟ</a></li>
+
+<li><a href="vat-calculator.html">🧾 คำนวณ VAT</a></li>
+
+<li><a href="unit-converter.html">📏 แปลงหน่วย (ลิตร ↔ ลูกบาศก์เมตร)</a></li>
+
+</ul>
+
+</section>
+
+<section class="section">
+<div class="tool" style="margin-top: 20px;">
+<h2>📖 บทความที่เกี่ยวข้อง</h2>
+<p>วิธีคิดค่าน้ำประปา กปน. และ กปภ. อัตราขั้นบันได ค่าบริการ ค่าน้ำดิบ พร้อมตัวอย่างคำนวณและวิธีอ่านมิเตอร์</p>
+<a class="back" href="../blog/water-bill-calculator-guide.html">อ่านคู่มือคำนวณค่าน้ำประปา →</a>
+</div>
+</section>
+
+</div>
+
+</main>
+
+<script>
+
+function $(id){return document.getElementById(id);}
+
+function fmt(n){
+return Number(n).toLocaleString("th-TH",{minimumFractionDigits:2,maximumFractionDigits:2});
+}
+
+function r2(x){return Math.round((x+1e-9)*100)/100;}
+
+const INF=Infinity;
+
+const MWA_TIERS=[[30,8.50],[40,10.03],[50,10.35],[60,10.68],[70,11.00],[80,11.33],[90,12.50],[100,12.82],[120,13.15],[160,13.47],[200,13.80],[INF,14.45]];
+
+const PWA_BASE=[[10,10.20],[20,16.00],[30,19.00],[50,21.20]];
+
+// ส่วนที่เกิน 50 ลบ.ม. ของผู้ใช้ที่อยู่อาศัย คิดตามอัตราประเภท 2 ของแต่ละพื้นที่
+const PWA_OVER={
+general:[[80,21.60],[100,21.65],[300,21.70],[1000,21.75],[2000,21.80],[3000,21.85],[INF,21.90]],
+phuket:[[80,24.00],[100,26.00],[INF,30.25]],
+private:[[80,23.00],[100,24.00],[300,27.40],[1000,27.50],[2000,27.60],[3000,27.80],[INF,28.00]]
+};
+
+const FEES={
+mwa:{"0.5":25,"0.75":40,"1":50,"1.5":80,"2":300,"3":400,"4":500,"6":900,"8":1100},
+pwa:{"0.5":30,"0.75":50,"1":60,"1.5":90,"2":350,"3":450,"4":550,"6":950,"8":1200}
+};
+
+const MWA_MIN=45;
+const RAW_RATE=0.15;
+const VAT_RATE=0.07;
+
+const SIZE_LABEL={"0.5":"½","0.75":"¾","1":"1","1.5":"1½","2":"2","3":"3","4":"4","6":"6","8":"8"};
+
+function onProviderChange(){
+const p=$("provider").value;
+$("areaRow").style.display=p==="pwa"?"block":"none";
+$("rawRow").style.display=p==="mwa"?"block":"none";
+}
+
+function getSettings(){
+return {
+provider:$("provider").value,
+size:$("meter").value,
+area:$("area").value,
+vat:$("vat").checked,
+raw:$("raw").checked
+};
+}
+
+function getTiers(s){
+return s.provider==="mwa"?MWA_TIERS:PWA_BASE.concat(PWA_OVER[s.area]);
+}
+
+function calcBill(s,units){
+
+const tiers=getTiers(s);
+let prev=0;
+let water=0;
+const rows=[];
+
+for(const [limit,rate] of tiers){
+if(units>prev){
+const to=Math.min(units,limit);
+const used=to-prev;
+const amt=r2(used*rate);
+rows.push({from:prev,to:to,used:used,rate:rate,amt:amt});
+water+=amt;
+}
+prev=limit;
+}
+
+water=r2(water);
+
+let minApplied=false;
+if(s.provider==="mwa"&&water<MWA_MIN){
+water=MWA_MIN;
+minApplied=true;
+}
+
+const raw=(s.provider==="mwa"&&s.raw)?r2(units*RAW_RATE):0;
+const service=FEES[s.provider][s.size];
+const sub=r2(water+raw+service);
+const vat=s.vat?r2(sub*VAT_RATE):0;
+
+return {rows:rows,water:water,minApplied:minApplied,raw:raw,service:service,sub:sub,vat:vat,total:r2(sub+vat)};
+
+}
+
+function fmtUnits(n){
+return Number(n).toLocaleString("th-TH",{maximumFractionDigits:2});
+}
+
+function calculateWater(){
+
+const s=getSettings();
+const out=$("result");
+
+let units=parseFloat($("units").value);
+const pv=parseFloat($("prevRead").value);
+const cv=parseFloat($("currRead").value);
+
+if(!isNaN(pv)&&!isNaN(cv)){
+
+if(cv<pv){
+out.innerHTML="<p>เลขมาตรครั้งนี้ต้องไม่น้อยกว่าเลขมาตรครั้งก่อน</p>";
+return;
+}
+
+units=r2(cv-pv);
+$("units").value=units;
+
+}
+
+if(isNaN(units)||units<0){
+out.innerHTML="<p>กรุณากรอกหน่วยน้ำที่ใช้ให้ถูกต้อง</p>";
+return;
+}
+
+if(units>100000){
+out.innerHTML="<p>จำนวนหน่วยสูงเกินไป กรุณาตรวจสอบตัวเลขอีกครั้ง</p>";
+return;
+}
+
+const b=calcBill(s,units);
+const who=s.provider==="mwa"?"กปน. (การประปานครหลวง)":"กปภ. (การประปาส่วนภูมิภาค)";
+
+const rows=[];
+
+rows.push(`<tr><th>ผู้ให้บริการ</th><td>${who}</td></tr>`);
+rows.push(`<tr><th>หน่วยน้ำที่ใช้</th><td>${fmtUnits(units)} ลบ.ม.</td></tr>`);
+rows.push(`<tr><th>ค่าน้ำ${b.minApplied?" (ขั้นต่ำ)":""}</th><td>${fmt(b.water)} บาท</td></tr>`);
+
+if(s.provider==="mwa"&&s.raw){
+rows.push(`<tr><th>ค่าน้ำดิบ (0.15 บาท/ลบ.ม.)</th><td>${fmt(b.raw)} บาท</td></tr>`);
+}
+
+rows.push(`<tr><th>ค่าบริการรายเดือน (มาตร ${SIZE_LABEL[s.size]} นิ้ว)</th><td>${fmt(b.service)} บาท</td></tr>`);
+rows.push(`<tr><th>รวมก่อน VAT</th><td>${fmt(b.sub)} บาท</td></tr>`);
+
+if(s.vat){
+rows.push(`<tr><th>ภาษีมูลค่าเพิ่ม 7%</th><td>${fmt(b.vat)} บาท</td></tr>`);
+}
+
+rows.push(`<tr><th>รวมค่าน้ำทั้งสิ้น</th><td><strong>${fmt(b.total)} บาท</strong></td></tr>`);
+
+if(units>0){
+rows.push(`<tr><th>เฉลี่ยต่อหน่วย</th><td>${fmt(b.total/units)} บาท/ลบ.ม.</td></tr>`);
+}
+
+const detail=b.rows.map(function(r){
+const a=r.from===0?0:r.from+1;
+return `<tr><td>${a}–${fmtUnits(r.to)}</td><td>${fmtUnits(r.used)}</td><td>${r.rate.toFixed(2)}</td><td>${fmt(r.amt)}</td></tr>`;
+}).join("\n");
+
+let notes="";
+
+if(b.minApplied){
+notes+="<p>ใช้น้ำน้อยกว่าเกณฑ์ขั้นต่ำ กปน. จึงคิดค่าน้ำขั้นต่ำ 45 บาท/เดือน</p>";
+}
+
+if(s.provider==="pwa"&&units>50){
+notes+="<p>ส่วนที่เกิน 50 ลบ.ม. คิดตามอัตราประเภท 2 ของพื้นที่ที่เลือก ซึ่งต่างจากอัตราบ้านอยู่อาศัยปกติ</p>";
+}
+
+out.innerHTML=
+`
+<h2>ผลการคำนวณค่าน้ำ</h2>
+
+<table>
+
+${rows.join("\n")}
+
+</table>
+
+<h3>แจกแจงค่าน้ำตามขั้นบันได</h3>
+
+<table>
+
+<tr><th>ช่วง (ลบ.ม.)</th><th>หน่วย</th><th>อัตรา (บาท)</th><th>เป็นเงิน (บาท)</th></tr>
+
+${detail||'<tr><td colspan="4">ไม่มีการใช้น้ำ</td></tr>'}
+
+</table>
+
+${notes}
+
+<p>เป็นค่าประมาณ ตัวเลขจริงขึ้นกับใบแจ้งหนี้ของ ${s.provider==="mwa"?"กปน.":"กปภ."}</p>
+
+`;
+
+}
+
+function reverseWater(){
+
+const s=getSettings();
+const out=$("result2");
+const bill=parseFloat($("billAmount").value);
+
+if(isNaN(bill)||bill<=0){
+out.innerHTML="<p>กรุณากรอกยอดบิลให้ถูกต้อง</p>";
+return;
+}
+
+const base=calcBill(s,0).total;
+
+if(bill<base-0.005){
+out.innerHTML=`<p>ยอดนี้ต่ำกว่าค่าใช้จ่ายขั้นต่ำต่อเดือน (${fmt(base)} บาท) กรุณาตรวจสอบการตั้งค่า เช่น ขนาดมาตร หรือผู้ให้บริการ</p>`;
+return;
+}
+
+const MAXU=3000;
+let best=null;
+let list=[];
+
+for(let u=0;u<=MAXU;u++){
+const t=calcBill(s,u).total;
+const d=Math.abs(t-bill);
+if(best===null||d<best-0.004){
+best=d;
+list=[u];
+}else if(Math.abs(d-best)<=0.004){
+list.push(u);
+}
+}
+
+if(best>1000){
+out.innerHTML="<p>ยอดสูงเกินกว่าช่วงที่เครื่องมือรองรับ (3,000 ลบ.ม.)</p>";
+return;
+}
+
+const lo=list[0];
+const hi=list[list.length-1];
+const label=lo===hi?`${lo}`:`${lo}–${hi}`;
+const chk=calcBill(s,lo);
+
+const rows=[];
+rows.push(`<tr><th>ยอดบิลที่กรอก</th><td>${fmt(bill)} บาท</td></tr>`);
+rows.push(`<tr><th>ใช้น้ำประมาณ</th><td><strong>${label} ลบ.ม. (หน่วย)</strong></td></tr>`);
+rows.push(`<tr><th>ยอดที่คำนวณได้ที่ ${lo} หน่วย</th><td>${fmt(chk.total)} บาท</td></tr>`);
+
+let note="";
+
+if(best>0.5){
+note="<p>ยอดที่กรอกไม่ตรงกับหน่วยน้ำจำนวนเต็มพอดี อาจเป็นเพราะตั้งค่าไม่ตรงกับใบแจ้งหนี้ (ขนาดมาตร VAT ค่าน้ำดิบ) หรือมียอดค้างและค่าใช้จ่ายอื่นรวมอยู่ในบิล</p>";
+}else if(lo!==hi){
+note="<p>ยอดนี้เป็นค่าน้ำขั้นต่ำ จึงบอกจำนวนหน่วยที่แน่นอนไม่ได้ ใช้ได้ตั้งแต่ "+lo+" ถึง "+hi+" หน่วย</p>";
+}
+
+out.innerHTML=
+`
+<h2>ผลการคำนวณย้อนกลับ</h2>
+
+<table>
+
+${rows.join("\n")}
+
+</table>
+
+${note}
+
+<p>เป็นค่าประมาณจากการตั้งค่าด้านบน ตัวเลขจริงขึ้นกับใบแจ้งหนี้</p>
+
+`;
+
+}
+
+function resetWater(){
+
+["units","prevRead","currRead"].forEach(function(id){
+$(id).value="";
+});
+
+$("result").innerHTML="<p>ผลลัพธ์จะแสดงที่นี่</p>";
+
+}
+
+onProviderChange();
+
+</script>
+
+<footer>
+
+<h3>ToolHub TH</h3>
+
+<p>
+
+รวมเครื่องมือออนไลน์ฟรี สำหรับนักเรียน นักศึกษา และทุกคน.
+
+</p>
+
+<p>
+
+<a href="../index.html">หน้าแรก</a> |
+
+
+<a href="../blog.html">บทความ</a> |
+
+<a href="../about.html">เกี่ยวกับ</a> |
+
+<a href="../contact.html">ติดต่อ</a> |
+
+<a href="../privacy.html">นโยบายความเป็นส่วนตัว</a>
+
+</p>
+
+<p>
+
+© 2026 ToolHub TH. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!-- WebApplication Schema -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "คำนวณค่าน้ำประปา",
+  "url": "https://pinwaru.github.io/toolhub-th/tools/water-bill-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "เครื่องคำนวณค่าน้ำประปาออนไลน์ฟรี ทั้งการประปานครหลวง (กปน.) และการประปาส่วนภูมิภาค (กปภ.) คิดแบบขั้นบันไดตามอัตราบ้านอยู่อาศัย รวมค่าบริการรายเดือนตามขนาดมาตร ค่าน้ำดิบ และ VAT 7% คำนวณจากเลขมาตรหรือย้อนกลับจากยอดบิลว่าใช้น้ำกี่หน่วย",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ToolHub TH",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pinwaru.github.io/toolhub-th/images/logo.png"
+    }
+  }
+}
+</script>
+
+<!-- Breadcrumb Schema -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://pinwaru.github.io/toolhub-th/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "เครื่องมือ",
+      "item": "https://pinwaru.github.io/toolhub-th/tools.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "คำนวณค่าน้ำ",
+      "item": "https://pinwaru.github.io/toolhub-th/tools/water-bill-calculator.html"
+    }
+  ]
+}
+</script>
+
+<!-- FAQ Schema -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ค่าน้ำประปาคิดหน่วยละกี่บาท?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ขึ้นกับผู้ให้บริการและปริมาณที่ใช้ บ้านอยู่อาศัยในเขต กปน. คิด 8.50 บาท/ลบ.ม. สำหรับ 30 หน่วยแรก แล้วเพิ่มเป็นขั้นบันไดจนถึง 14.45 บาท/ลบ.ม. เมื่อใช้เกิน 200 หน่วย ส่วน กปภ. คิด 10.20 บาท/ลบ.ม. สำหรับ 10 หน่วยแรก 16.00 บาทสำหรับหน่วยที่ 11-20 19.00 บาทสำหรับหน่วยที่ 21-30 และ 21.20 บาทสำหรับหน่วยที่ 31-50 (ยังไม่รวมค่าบริการรายเดือนและ VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1 หน่วยน้ำประปาเท่ากับกี่ลิตร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 หน่วยน้ำประปาเท่ากับ 1 ลูกบาศก์เมตร (ลบ.ม.) หรือ 1,000 ลิตร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ใช้น้ำ 20 หน่วย ค่าน้ำเท่าไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ถ้าใช้มาตร ½ นิ้ว รวม VAT 7% กปน. ประมาณ 211.86 บาท (ค่าน้ำ 170 + ค่าน้ำดิบ 3 + ค่าบริการ 25 บาท แล้วบวก VAT) ส่วน กปภ. พื้นที่ทั่วไปประมาณ 312.44 บาท (ค่าน้ำ 262 + ค่าบริการ 30 บาท แล้วบวก VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ค่าบริการรายเดือนของมาตรน้ำคิดอย่างไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "เรียกเก็บทุกเดือนตามขนาดมาตรวัดน้ำ แม้ไม่ได้ใช้น้ำ บ้านทั่วไปใช้มาตร ½ นิ้ว ซึ่ง กปน. 25 บาท/เดือน และ กปภ. 30 บาท/เดือน (ยังไม่รวม VAT)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ถ้ารู้ยอดบิลแล้ว จะรู้ได้อย่างไรว่าใช้น้ำกี่หน่วย?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ใช้ช่องคำนวณย้อนกลับในหน้านี้ กรอกยอดรวมในบิล ระบบจะค้นหาจำนวนหน่วยที่ให้ยอดใกล้เคียงที่สุดตามการตั้งค่าผู้ให้บริการและขนาดมาตร"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "เครื่องคำนวณค่าน้ำของ ToolHub TH ใช้งานฟรีหรือไม่?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ใช้งานฟรี ไม่ต้องสมัครสมาชิก และคัดลอกผลลัพธ์ไปส่งต่อในแชตได้ทันที ผลลัพธ์เป็นค่าประมาณ ตัวเลขจริงขึ้นกับใบแจ้งหนี้ของ กปน. หรือ กปภ."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+
+</html>
